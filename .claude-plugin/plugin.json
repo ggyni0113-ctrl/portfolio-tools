@@ -1,0 +1,6 @@
+{
+  "name": "portfolio-tools",
+  "version": "1.0.0",
+  "description": "더프롬 기획팀 포트폴리오 검수·생성·업데이트 스킬 (폴더 히어로+탭 HTML, 대외비 마스킹 포함)",
+  "author": { "name": "더프롬 기획팀" }
+}

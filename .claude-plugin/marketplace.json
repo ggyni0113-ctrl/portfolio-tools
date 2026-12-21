@@ -1,0 +1,11 @@
+{
+  "name": "the-from-tools",
+  "owner": { "name": "더프롬 기획팀" },
+  "plugins": [
+    {
+      "name": "portfolio-tools",
+      "source": "./",
+      "description": "포트폴리오 검수·생성·업데이트 스킬"
+    }
+  ]
+}
